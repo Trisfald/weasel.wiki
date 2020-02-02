@@ -1,1 +1,1 @@
-Welcome to the weasel-ttbs wiki!
+Welcome to the weasel wiki!
