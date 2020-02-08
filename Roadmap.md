@@ -6,6 +6,7 @@ This document defines a high level roadmap for weasel development.
 
 - Event to remove a team.
 - Inanimate objects on the battlefields.
+- Events to modify/regenerate statistics and abilities.
 
 ## Items under consideration
 
