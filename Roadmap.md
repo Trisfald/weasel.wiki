@@ -8,17 +8,20 @@ This document defines a high level roadmap for weasel development.
 
 ## Items under consideration
 
+- #### Rules for long lasting effects.
+
+- #### Example with undo/redo of events.
+
 - #### An example featuring play over network with a server and a client.
 
 - #### Statistics for teams.
 
 - #### A function in `RoundsRules` to fire events in between rounds.
 
-- #### Rules for long lasting effects.
-
 - #### Graveyard for defeated creatures.
 
 ## Items discarded
+
 - #### Labels for entities.
   The same functionality can be expressed with long lasting effects.
 
