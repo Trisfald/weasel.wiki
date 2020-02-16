@@ -4,7 +4,7 @@ This document defines a high level roadmap for weasel development.
 
 ## Next features
 
-- #### Inanimate objects on the battlefields.
+- #### Inanimate objects on the battlefield.
 
 ## Items under consideration
 
