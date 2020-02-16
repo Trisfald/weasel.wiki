@@ -10,8 +10,6 @@ This document defines a high level roadmap for weasel development.
 
 - #### An example featuring play over network with a server and a client.
 
-- #### Event to alter the space model.
-
 - #### Statistics for teams.
 
 - #### A function in `RoundsRules` to fire events in between rounds.
