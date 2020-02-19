@@ -6,9 +6,9 @@ This document defines a high level roadmap for weasel development.
 
 - #### Inanimate objects on the battlefield.
 
-## Items under consideration
+- #### Support for status effects.
 
-- #### Rules for long lasting effects.
+## Items under consideration
 
 - #### Example with undo/redo of events.
 
