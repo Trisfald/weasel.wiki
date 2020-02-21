@@ -4,8 +4,6 @@ This document defines a high level roadmap for weasel development.
 
 ## Next features
 
-- #### Inanimate objects on the battlefield.
-
 - #### Support for status effects.
 
 ## Items under consideration
