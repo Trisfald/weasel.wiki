@@ -4,6 +4,8 @@ This document defines a high level roadmap for weasel development.
 
 ## Next features
 
+- #### Replaces usage of HashMap with sorted vectors.
+
 - #### Support for status effects.
 
 ## Items under consideration
