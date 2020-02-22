@@ -8,8 +8,6 @@ This document defines a high level roadmap for weasel development.
 
 ## Items under consideration
 
-- #### Replace usage of HashMaps with sorted vectors.
-
 - #### Example with undo/redo of events.
 
 - #### An example featuring play over network with a server and a client.
@@ -18,7 +16,7 @@ This document defines a high level roadmap for weasel development.
 
 - #### A function in `RoundsRules` to fire events in between rounds.
 
-- #### Graveyard for defeated creatures.
+- #### Graveyard for defeated creatures / objects.
 
 ## Items discarded
 
@@ -28,3 +26,5 @@ This document defines a high level roadmap for weasel development.
 - #### Event to transform a creature into another one. 
   It can be done by altering / regenerating a creature's statistics and abilities.
 
+- #### Replace usage of HashMaps with sorted vectors.
+  Fixed iteration order consistency by switching to IndexMaps.
