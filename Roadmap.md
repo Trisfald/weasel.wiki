@@ -8,13 +8,9 @@ This document defines a high level roadmap for weasel development.
 
 ## Items under consideration
 
-- #### Example with undo/redo of events.
-
 - #### An example featuring play over network with a server and a client.
 
 - #### Statistics for teams.
-
-- #### A function in `RoundsRules` to fire events in between rounds.
 
 - #### Graveyard for defeated creatures / objects.
 
@@ -28,3 +24,6 @@ This document defines a high level roadmap for weasel development.
 
 - #### Replace usage of HashMaps with sorted vectors.
   Fixed iteration order consistency by switching to IndexMaps.
+
+- #### A function in `RoundsRules` to fire events in between rounds.
+  Redundant. `on_round_end`/`on_round_start` do the same thing. 
