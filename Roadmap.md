@@ -8,11 +8,13 @@ This document defines a high level roadmap for weasel development.
 
 ## Items under consideration
 
-- #### An example featuring play over network with a server and a client.
-
 - #### Statistics for teams.
 
 - #### Graveyard for defeated creatures / objects.
+
+- #### More system metrics.
+
+- #### An example featuring play over network with a server and a client.
 
 ## Items discarded
 
