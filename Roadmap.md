@@ -4,17 +4,11 @@ This document defines a high level roadmap for weasel development.
 
 ## Next features
 
-- #### Support for status effects.
+- Please have look at the project board!
 
 ## Items under consideration
 
-- #### Statistics for teams.
-
 - #### Graveyard for defeated creatures / objects.
-
-- #### More system metrics.
-
-- #### An example featuring play over network with a server and a client.
 
 ## Items discarded
 
