@@ -4,7 +4,7 @@ This document defines a high level roadmap for weasel development.
 
 ## Next features
 
-- Please have look at the project board!
+Please have look at the project board!
 
 ## Items under consideration
 
