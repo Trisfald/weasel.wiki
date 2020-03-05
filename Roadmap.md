@@ -10,6 +10,8 @@ Please have look at the project board!
 
 - #### Graveyard for defeated creatures / objects.
 
+- #### Provide generic, feature-rich implementations of `Statistic`, `Ability` and rules.
+
 ## Items discarded
 
 - #### Labels for entities.
