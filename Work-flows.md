@@ -14,3 +14,8 @@ Creating events is up to the user of the library. Keep in mind that some events 
 High level overview of the workflow for weasel `Clients`.
 
 ![](https://github.com/Trisfald/weasel/blob/master/resources/client.png)
+
+# Event workflow
+Overview on how the events are processed.
+
+![](https://github.com/Trisfald/weasel/blob/master/resources/event.png)
